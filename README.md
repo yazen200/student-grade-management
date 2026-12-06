@@ -1,17 +1,26 @@
 # Student Grade Management System (学生成绩管理系统)
 
-A Flask web application for teachers to manage student grades and for students to look up scores, with mobile-friendly views.
+A lightweight Flask web application for teachers to record/manage grades and for students to look up scores, with mobile-friendly views.
 
-基于 Flask 开发的学生成绩管理系统，支持教师管理成绩与学生查询成绩，并适配移动端。
+基于 Flask 的轻量级学生成绩管理系统，支持教师录入与管理成绩、学生查询成绩，并适配移动端浏览。
 
 ## Features | 功能特点
-* Teacher grade entry and updates / 教师录入与修改成绩
-* Student grade lookup by ID / 按学号查询成绩
-* Mobile-responsive interface / 移动端适配界面
+* Role selection (Teacher / Student) / 身份选择（教师端 / 学生端）
+* Weighted grade entry & class stats (Midterm 20%, Final 40%, Homework 20%, Lab 20%) / 加权成绩录入与班级统计（期中 20%、期末 40%、平时 20%、实验 20%）
+* Student score lookup & total grade calculation / 按学号查询成绩与总成绩计算
 
 ## Screenshots | 界面预览
-* Teacher & Grades View / 教师与成绩界面: `![Grades View](screenshots/grades.png)`
-* Student View / 学生查询界面: `![Student View](screenshots/student.png)`
+* **Role Selection | 身份选择**
+  ![Role Selection](screenshots/role-select.png)
+
+* **Teacher Portal | 教师端管理**
+  ![Teacher Portal](screenshots/teacher-portal.png)
+
+* **Student Lookup | 学生成绩查询**
+  ![Student Lookup](screenshots/student-lookup.png)
+
+* **Grade Result | 成绩查询结果**
+  ![Grade Result](screenshots/student-result.png)
 
 ## Run Locally | 本地运行
 ```bash
